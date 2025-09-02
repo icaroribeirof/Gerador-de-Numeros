@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Gerador de Números Aleatórios</title>
+</head>
+<body>
+
+    <!-- Contêiner onde ficam todos os itens -->
+    <div class="container">
+        <!-- Título -->
+        <h2>Gerador de Números</h2>
+
+        <!-- Campos -->
+        <div class="input-group">
+            <div class="input-field">
+                <label for="min">Min:</label>
+                <input type="number" name="min" id="min" >
+            </div>
+            <div class="input-field">
+                <label for="max">Max:</label>
+                <input type="number" name="max" id="max">
+            </div>
+        </div>
+
+        <!-- Botão de gerar -->
+        <button id="generate">Gerar</button>
+
+        <!-- Resultado gerado -->
+        <div id="result">
+            <span>
+                00
+            </span>
+        </div>
+
+    </div>
+
+    <!-- Conecta com o arquivo JS -->
+    <script src="js/script.js"></script>
+    
+</body>
+</html>
